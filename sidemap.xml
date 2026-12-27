@@ -1,7 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
   <url>
     <loc>https://usamasulaim2001.github.io/</loc>
     <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+
+    <!-- Hotunan Portfolio -->
+    <image:image>
+      <image:loc>https://usamasulaim2001.github.io/EPHIC%20TRADER.jpg</image:loc>
+      <image:title>Usama Sulaiman Abdullahi - EPHIC TRADER</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://usamasulaim2001.github.io/xau%20b4.jpg</image:loc>
+      <image:title>XAU Gold Setup Before</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://usamasulaim2001.github.io/xau%20after.jpg</image:loc>
+      <image:title>XAU Gold Setup After</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://usamasulaim2001.github.io/btc.jpg</image:loc>
+      <image:title>Bitcoin Chart Setup 1</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://usamasulaim2001.github.io/btc2.jpg</image:loc>
+      <image:title>Bitcoin Chart Setup 2</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://usamasulaim2001.github.io/gym1.jpg</image:loc>
+      <image:title>Gym Workout 1</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://usamasulaim2001.github.io/gym2.png</image:loc>
+      <image:title>Gym Workout 2</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://usamasulaim2001.github.io/gym3.png</image:loc>
+      <image:title>Gym Workout 3</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://usamasulaim2001.github.io/usama.jpg</image:loc>
+      <image:title>Usama Sulaiman Abdullahi Personal Photo 1</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://usamasulaim2001.github.io/usama1.jpg</image:loc>
+      <image:title>Usama Sulaiman Abdullahi Personal Photo 2</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://usamasulaim2001.github.io/happy%20Independence.jpg</image:loc>
+      <image:title>Happy Independence Day</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://usamasulaim2001.github.io/EPHIC%20TRADER%20logo.jpg</image:loc>
+      <image:title>EPHIC TRADER Logo</image:title>
+    </image:image>
   </url>
+
 </urlset>
