@@ -9,13 +9,22 @@
     
     <!-- Google SEO Optimization -->
     <meta name="description" content="Official portfolio of Usama Sulaiman Abdullahi (EPHIC TRADER) - Financial Markets Trader specializing in XAU Gold, Crypto, and Forex. Based in Kano State, Nigeria.">
-    <meta name="keywords" content="EPHIC TRADER, Usama Sulaiman Abdullahi, usamasulaim2001, Forex Trader Kano, XAU Trader Nigeria, Crypto Trader, Bodybuilding">
+    <meta name="keywords" content="EPHIC TRADER, Usama Sulaiman Abdullahi, usamasulaim2001, Forex Trader Kano, XAU Trader Nigeria, Crypto Trader, Bodybuilding, SMC Trader">
     <meta name="author" content="Usama Sulaiman Abdullahi">
     <title>Usama Sulaiman Abdullahi | EPHIC TRADER</title>
 
     <!-- Favicon -->
     <link rel="icon" type="image/jpeg" href="EPHIC%20TRADER%20logo.jpg">
     <link rel="apple-touch-icon" href="EPHIC%20TRADER%20logo.jpg">
+
+    <!-- Google Analytics (GA4) - Maimakon G-XXXXXXXXXX saka ID ɗinka idan kana da shi -->
+    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script> -->
 
     <!-- Structured Data (JSON-LD) for SEO -->
     <script type="application/ld+json">
@@ -190,6 +199,133 @@
             font-size: 0.9rem;
         }
 
+        /* Live Price Ticker */
+        .price-ticker {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .price-card {
+            background-color: #1f2937;
+            border: 1px solid #374151;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+        }
+        .price-card h3 {
+            margin: 0 0 5px 0;
+            color: #9ca3af;
+            font-size: 1rem;
+        }
+        .price-card .price {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #10b981;
+        }
+        .price-card .change {
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+        .up { color: #34d399; }
+        .down { color: #f87171; }
+
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .service-card {
+            background-color: #1f2937;
+            border: 1px solid #374151;
+            border-radius: 10px;
+            padding: 18px;
+            transition: border-color 0.3s;
+        }
+        .service-card:hover {
+            border-color: #10b981;
+        }
+        .service-card h3 {
+            color: #10b981;
+            margin-top: 0;
+            font-size: 1.1rem;
+        }
+        .service-card p {
+            color: #9ca3af;
+            font-size: 0.9rem;
+            margin-bottom: 0;
+        }
+
+        /* Track Record */
+        .track-record {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .record-card {
+            background-color: #1f2937;
+            border-left: 4px solid #10b981;
+            padding: 15px;
+            border-radius: 6px;
+        }
+        .record-card .pair {
+            font-weight: bold;
+            color: #e2e8f0;
+        }
+        .record-card .pips {
+            color: #34d399;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+        .record-card .date {
+            color: #6b7280;
+            font-size: 0.85rem;
+        }
+
+        /* Testimonials */
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .testimonial-card {
+            background-color: #1f2937;
+            border: 1px solid #374151;
+            border-radius: 10px;
+            padding: 18px;
+            font-style: italic;
+        }
+        .testimonial-card .author {
+            font-style: normal;
+            font-weight: bold;
+            color: #10b981;
+            margin-top: 10px;
+            display: block;
+        }
+
+        /* FAQ */
+        details {
+            background-color: #1f2937;
+            border: 1px solid #374151;
+            border-radius: 8px;
+            padding: 12px 15px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+        details summary {
+            font-weight: bold;
+            color: #34d399;
+            outline: none;
+        }
+        details p {
+            margin-top: 10px;
+            color: #9ca3af;
+        }
+
         /* Floating WhatsApp Button */
         .whatsapp-float {
             position: fixed;
@@ -212,6 +348,33 @@
         }
         .whatsapp-float:hover {
             transform: scale(1.1);
+        }
+
+        /* Back to Top */
+        .back-to-top {
+            position: fixed;
+            width: 45px;
+            height: 45px;
+            bottom: 90px;
+            right: 27px;
+            background-color: #374151;
+            color: #10b981;
+            border-radius: 50%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 20px;
+            z-index: 99;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .back-to-top:hover {
+            background-color: #10b981;
+            color: #0b0f19;
+        }
+        .back-to-top.show {
+            display: flex;
         }
 
         /* Lightbox */
@@ -302,6 +465,24 @@
         </div>
     </header>
 
+    <!-- LIVE MARKET PRICES -->
+    <div class="container fade-in">
+        <h2>Live Market Prices</h2>
+        <p>Real-time Gold (XAU) and Bitcoin (BTC) prices:</p>
+        <div class="price-ticker">
+            <div class="price-card">
+                <h3>Gold (XAU/USD)</h3>
+                <div class="price" id="xau-price">Loading...</div>
+                <div class="change" id="xau-change"></div>
+            </div>
+            <div class="price-card">
+                <h3>Bitcoin (BTC/USD)</h3>
+                <div class="price" id="btc-price">Loading...</div>
+                <div class="change" id="btc-change"></div>
+            </div>
+        </div>
+    </div>
+
     <div class="container fade-in">
         <h2>About Me</h2>
         <p>Welcome to my official portfolio. I am <strong>Usama Sulaiman Abdullahi</strong>, widely known in the financial space as <strong>EPHIC TRADER</strong>. Based in Kano State, Nigeria, I completed my education from primary to secondary school levels. In 2024, I transitioned into the financial markets, focusing my expertise on trading Gold (XAU), Cryptocurrencies, and Forex pairs.</p>
@@ -330,6 +511,58 @@
                 <td>English, Hausa (Native)</td>
             </tr>
         </table>
+    </div>
+
+    <!-- WHAT I OFFER (SERVICES) -->
+    <div class="container fade-in">
+        <h2>What I Offer</h2>
+        <p>Services available for beginners and advanced traders:</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Mentorship / Coaching</h3>
+                <p>One-on-one mentorship to help you understand SMC, price action, and risk management.</p>
+            </div>
+            <div class="service-card">
+                <h3>Trading Signals</h3>
+                <p>Accurate XAU and BTC setups with clear entry, stop loss, and take profit levels.</p>
+            </div>
+            <div class="service-card">
+                <h3>Chart Analysis</h3>
+                <p>Detailed technical analysis and market breakdowns for Gold, Crypto, and Forex pairs.</p>
+            </div>
+            <div class="service-card">
+                <h3>Account Management</h3>
+                <p>Professional management of your trading account with strict risk control.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- TRACK RECORD / TRADING RESULTS -->
+    <div class="container fade-in">
+        <h2>Trading Track Record</h2>
+        <p>Recent successful setups (for illustration — update with your real results):</p>
+        <div class="track-record">
+            <div class="record-card">
+                <div class="pair">XAU/USD — Buy Setup</div>
+                <div class="pips">+180 Pips</div>
+                <div class="date">Dec 2024</div>
+            </div>
+            <div class="record-card">
+                <div class="pair">BTC/USD — Swing Trade</div>
+                <div class="pips">+2,500 Points</div>
+                <div class="date">Nov 2024</div>
+            </div>
+            <div class="record-card">
+                <div class="pair">XAU/USD — Breakout</div>
+                <div class="pips">+120 Pips</div>
+                <div class="date">Oct 2024</div>
+            </div>
+            <div class="record-card">
+                <div class="pair">EUR/USD — Intraday</div>
+                <div class="pips">+65 Pips</div>
+                <div class="date">Sep 2024</div>
+            </div>
+        </div>
     </div>
 
     <!-- RUKUNI NA 1: CHART ANALYSIS GALLERY -->
@@ -365,6 +598,47 @@
             <img src="happy%20Independence.jpg" alt="Happy Independence Day">
             <img src="EPHIC%20TRADER%20logo.jpg" alt="Ephic Trader Logo">
         </div>
+    </div>
+
+    <!-- TESTIMONIALS -->
+    <div class="container fade-in">
+        <h2>What Clients Say</h2>
+        <p>Feedback from people I have worked with (replace with real testimonials):</p>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                "EPHIC TRADER helped me understand SMC and risk management. My trading improved a lot!"
+                <span class="author">— Musa A., Kano</span>
+            </div>
+            <div class="testimonial-card">
+                "Clear signals and honest analysis. Highly recommended for anyone serious about XAU trading."
+                <span class="author">— Ibrahim S., Abuja</span>
+            </div>
+            <div class="testimonial-card">
+                "His discipline in both trading and fitness is inspiring. Great mentor!"
+                <span class="author">— Yusuf M., Kaduna</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="container fade-in">
+        <h2>Frequently Asked Questions</h2>
+        <details>
+            <summary>Do you teach beginners?</summary>
+            <p>Yes! I offer mentorship for complete beginners, starting from the basics of chart reading, risk management, and SMC concepts.</p>
+        </details>
+        <details>
+            <summary>How much is mentorship?</summary>
+            <p>Prices depend on the package (monthly, one-on-one, or group). Contact me on WhatsApp for current rates.</p>
+        </details>
+        <details>
+            <summary>What markets do you trade?</summary>
+            <p>I focus mainly on Gold (XAU/USD), Bitcoin (BTC/USD), and major Forex pairs.</p>
+        </details>
+        <details>
+            <summary>How can I contact you?</summary>
+            <p>You can reach me via WhatsApp (+234 916 105 4955) or email (usamasulaiman1212@gmail.com).</p>
+        </details>
     </div>
 
     <div class="container fade-in">
@@ -410,6 +684,9 @@
         💬
     </a>
 
+    <!-- Back to Top -->
+    <a href="#" class="back-to-top" id="backToTop" title="Back to top">↑</a>
+
     <!-- Lightbox -->
     <div class="lightbox" id="lightbox">
         <span class="lightbox-close" id="lightbox-close">&times;</span>
@@ -452,6 +729,47 @@
         }, { threshold: 0.1 });
 
         fadeElements.forEach(el => observer.observe(el));
+
+        // Back to Top
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        });
+
+        // Live Prices (CoinGecko API)
+        async function fetchPrices() {
+            try {
+                const res = await fetch('https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,tether-gold&vs_currencies=usd&include_24hr_change=true');
+                const data = await res.json();
+
+                if (data.bitcoin) {
+                    document.getElementById('btc-price').textContent = '$' + data.bitcoin.usd.toLocaleString();
+                    const btcChange = data.bitcoin.usd_24h_change.toFixed(2);
+                    const btcChangeEl = document.getElementById('btc-change');
+                    btcChangeEl.textContent = (btcChange >= 0 ? '▲ +' : '▼ ') + btcChange + '% (24h)';
+                    btcChangeEl.className = 'change ' + (btcChange >= 0 ? 'up' : 'down');
+                }
+
+                if (data['tether-gold']) {
+                    document.getElementById('xau-price').textContent = '$' + data['tether-gold'].usd.toLocaleString();
+                    const xauChange = data['tether-gold'].usd_24h_change.toFixed(2);
+                    const xauChangeEl = document.getElementById('xau-change');
+                    xauChangeEl.textContent = (xauChange >= 0 ? '▲ +' : '▼ ') + xauChange + '% (24h)';
+                    xauChangeEl.className = 'change ' + (xauChange >= 0 ? 'up' : 'down');
+                }
+            } catch (err) {
+                console.error('Price fetch error:', err);
+                document.getElementById('xau-price').textContent = 'N/A';
+                document.getElementById('btc-price').textContent = 'N/A';
+            }
+        }
+
+        fetchPrices();
+        setInterval(fetchPrices, 60000); // Update every 60 seconds
     </script>
 
 </body>
