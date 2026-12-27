@@ -13,6 +13,10 @@
     <meta name="author" content="Usama Sulaiman Abdullahi">
     <title>Usama Sulaiman Abdullahi | EPHIC TRADER</title>
 
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="EPHIC%20TRADER%20logo.jpg">
+    <link rel="apple-touch-icon" href="EPHIC%20TRADER%20logo.jpg">
+
     <!-- Structured Data (JSON-LD) for SEO -->
     <script type="application/ld+json">
     {
@@ -41,6 +45,9 @@
     </script>
 
     <style>
+        html {
+            scroll-behavior: smooth;
+        }
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #0b0f19;
@@ -74,6 +81,22 @@
             color: #9ca3af;
             font-size: 1.2rem;
             margin-top: 10px;
+        }
+        .hero-badges {
+            margin-top: 15px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
+        .hero-badge {
+            background-color: #1f2937;
+            border: 1px solid #374151;
+            color: #34d399;
+            font-size: 0.85rem;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-weight: 600;
         }
         .container {
             max-width: 850px;
@@ -117,6 +140,7 @@
             object-fit: cover;
             background-color: #1f2937;
             transition: transform 0.3s ease;
+            cursor: pointer;
         }
         .gallery img:hover {
             transform: scale(1.05);
@@ -165,6 +189,101 @@
             color: #6b7280;
             font-size: 0.9rem;
         }
+
+        /* Floating WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: #fff;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.4);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        /* Lightbox */
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .lightbox.active {
+            display: flex;
+        }
+        .lightbox img {
+            max-width: 100%;
+            max-height: 100%;
+            border-radius: 8px;
+            box-shadow: 0 0 30px rgba(16, 185, 129, 0.4);
+        }
+        .lightbox-close {
+            position: absolute;
+            top: 15px;
+            right: 25px;
+            font-size: 40px;
+            color: #fff;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Share Buttons */
+        .share-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin-top: 15px;
+        }
+        .share-btn {
+            display: inline-block;
+            padding: 10px 18px;
+            border-radius: 25px;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: opacity 0.3s;
+        }
+        .share-btn:hover {
+            opacity: 0.85;
+        }
+        .share-wa { background-color: #25d366; }
+        .share-x { background-color: #000000; border: 1px solid #374151; }
+        .share-fb { background-color: #1877f2; }
+        .share-tg { background-color: #0088cc; }
     </style>
 </head>
 <body>
@@ -174,9 +293,16 @@
         <img src="EPHIC%20TRADER.jpg" alt="Usama Sulaiman Abdullahi (EPHIC TRADER)" class="profile-img">
         <h1>EPHIC TRADER</h1>
         <p>Financial Markets Trader & Bodybuilder</p>
+        <div class="hero-badges">
+            <span class="hero-badge">XAU Specialist</span>
+            <span class="hero-badge">SMC Trader</span>
+            <span class="hero-badge">Kano, Nigeria</span>
+            <span class="hero-badge">Since 2024</span>
+            <span class="hero-badge">Bodybuilder</span>
+        </div>
     </header>
 
-    <div class="container">
+    <div class="container fade-in">
         <h2>About Me</h2>
         <p>Welcome to my official portfolio. I am <strong>Usama Sulaiman Abdullahi</strong>, widely known in the financial space as <strong>EPHIC TRADER</strong>. Based in Kano State, Nigeria, I completed my education from primary to secondary school levels. In 2024, I transitioned into the financial markets, focusing my expertise on trading Gold (XAU), Cryptocurrencies, and Forex pairs.</p>
         
@@ -207,7 +333,7 @@
     </div>
 
     <!-- RUKUNI NA 1: CHART ANALYSIS GALLERY -->
-    <div class="container">
+    <div class="container fade-in">
         <h2>Trading Gallery & Chart Analysis</h2>
         <p>Technical chart setups and live analysis for XAU and BTC pairs:</p>
         <div class="gallery">
@@ -219,7 +345,7 @@
     </div>
 
     <!-- RUKUNI NA 2: GYM BODYBUILDING GALLERY -->
-    <div class="container">
+    <div class="container fade-in">
         <h2>Gym & Bodybuilding Gallery</h2>
         <p>Physical progression tracking and workout updates:</p>
         <div class="gallery">
@@ -230,7 +356,7 @@
     </div>
 
     <!-- RUKUNI NA 3: PERSONAL PHOTOS GALLERY -->
-    <div class="container">
+    <div class="container fade-in">
         <h2>Personal Gallery & Branding</h2>
         <p>Discipline, branding, and lifestyle updates:</p>
         <div class="gallery">
@@ -241,7 +367,7 @@
         </div>
     </div>
 
-    <div class="container">
+    <div class="container fade-in">
         <h2>Connect With Me</h2>
         <p>Follow my analysis, fitness updates, and setups across my official channels under the unified handle <strong>@usamasulaim2001</strong>:</p>
         <div class="grid-links">
@@ -255,7 +381,19 @@
         </div>
     </div>
 
-    <div class="container" style="text-align: center;">
+    <!-- SHARE BUTTONS -->
+    <div class="container fade-in">
+        <h2>Share My Portfolio</h2>
+        <p>Help me reach more people by sharing my official portfolio:</p>
+        <div class="share-buttons">
+            <a class="share-btn share-wa" href="https://wa.me/?text=https://usamasulaim2001.github.io/" target="_blank">WhatsApp</a>
+            <a class="share-btn share-x" href="https://twitter.com/intent/tweet?url=https://usamasulaim2001.github.io/" target="_blank">X (Twitter)</a>
+            <a class="share-btn share-fb" href="https://www.facebook.com/sharer/sharer.php?u=https://usamasulaim2001.github.io/" target="_blank">Facebook</a>
+            <a class="share-btn share-tg" href="https://t.me/share/url?url=https://usamasulaim2001.github.io/" target="_blank">Telegram</a>
+        </div>
+    </div>
+
+    <div class="container fade-in" style="text-align: center;">
         <h2>Direct Business Inquiries</h2>
         <p>For mentorship, collaborations, or trading inquiries, reach out directly:</p>
         <p><strong>Email:</strong> usamasulaiman1212@gmail.com</p>
@@ -266,6 +404,55 @@
     <footer>
         &copy; 2026 EPHIC TRADER. All Rights Reserved.
     </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/2349161054955" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+        💬
+    </a>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightbox-close">&times;</span>
+        <img src="" alt="Enlarged image" id="lightbox-img">
+    </div>
+
+    <script>
+        // Lightbox functionality
+        const galleryImages = document.querySelectorAll('.gallery img');
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxClose = document.getElementById('lightbox-close');
+
+        galleryImages.forEach(img => {
+            img.addEventListener('click', () => {
+                lightboxImg.src = img.src;
+                lightboxImg.alt = img.alt;
+                lightbox.classList.add('active');
+            });
+        });
+
+        lightboxClose.addEventListener('click', () => {
+            lightbox.classList.remove('active');
+        });
+
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) {
+                lightbox.classList.remove('active');
+            }
+        });
+
+        // Fade-in on scroll
+        const fadeElements = document.querySelectorAll('.fade-in');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        fadeElements.forEach(el => observer.observe(el));
+    </script>
 
 </body>
 </html>
