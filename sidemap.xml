@@ -8,66 +8,82 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
 
-    <!-- Hotunan Portfolio -->
+    <!-- Babban Hoton Fuska / Profile -->
     <image:image>
       <image:loc>https://usamasulaim2001.github.io/EPHIC%20TRADER.jpg</image:loc>
-      <image:title>Usama Sulaiman Abdullahi - EPHIC TRADER</image:title>
+      <image:title>Usama Sulaiman Abdullahi (EPHIC TRADER)</image:title>
+      <image:caption>Usama Sulaiman Abdullahi - Financial Markets Trader &amp; Bodybuilder based in Kano, Nigeria</image:caption>
     </image:image>
 
+    <!-- Trading / Chart Analysis Gallery -->
     <image:image>
       <image:loc>https://usamasulaim2001.github.io/xau%20b4.jpg</image:loc>
-      <image:title>XAU Gold Setup Before</image:title>
+      <image:title>EPHIC TRADER XAU Gold Setup Before</image:title>
+      <image:caption>XAU/USD Gold chart analysis before setup by Usama Sulaiman Abdullahi</image:caption>
     </image:image>
 
     <image:image>
       <image:loc>https://usamasulaim2001.github.io/xau%20after.jpg</image:loc>
-      <image:title>XAU Gold Setup After</image:title>
+      <image:title>EPHIC TRADER XAU Gold Setup After</image:title>
+      <image:caption>XAU/USD Gold chart analysis after setup by Usama Sulaiman Abdullahi</image:caption>
     </image:image>
 
     <image:image>
       <image:loc>https://usamasulaim2001.github.io/btc.jpg</image:loc>
-      <image:title>Bitcoin Chart Setup 1</image:title>
+      <image:title>EPHIC TRADER BTC Setup 1</image:title>
+      <image:caption>Bitcoin BTC/USD chart analysis by Usama Sulaiman Abdullahi</image:caption>
     </image:image>
 
     <image:image>
       <image:loc>https://usamasulaim2001.github.io/btc2.jpg</image:loc>
-      <image:title>Bitcoin Chart Setup 2</image:title>
+      <image:title>EPHIC TRADER BTC Setup 2</image:title>
+      <image:caption>Bitcoin BTC/USD chart analysis 2 by Usama Sulaiman Abdullahi</image:caption>
     </image:image>
 
+    <!-- Gym & Bodybuilding Gallery -->
     <image:image>
       <image:loc>https://usamasulaim2001.github.io/gym1.jpg</image:loc>
-      <image:title>Gym Workout 1</image:title>
+      <image:title>Usama Sulaiman Abdullahi Gym Workout 1</image:title>
+      <image:caption>Bodybuilding and fitness progression by EPHIC TRADER</image:caption>
     </image:image>
 
     <image:image>
       <image:loc>https://usamasulaim2001.github.io/gym2.png</image:loc>
-      <image:title>Gym Workout 2</image:title>
+      <image:title>Usama Sulaiman Abdullahi Gym Workout 2</image:title>
+      <image:caption>Bodybuilding and fitness progression by EPHIC TRADER</image:caption>
     </image:image>
 
     <image:image>
       <image:loc>https://usamasulaim2001.github.io/gym3.png</image:loc>
-      <image:title>Gym Workout 3</image:title>
+      <image:title>Usama Sulaiman Abdullahi Gym Workout 3</image:title>
+      <image:caption>Bodybuilding and fitness progression by EPHIC TRADER</image:caption>
     </image:image>
 
+    <!-- Personal Gallery & Branding -->
     <image:image>
       <image:loc>https://usamasulaim2001.github.io/usama.jpg</image:loc>
       <image:title>Usama Sulaiman Abdullahi Personal Photo 1</image:title>
+      <image:caption>Usama Sulaiman Abdullahi (EPHIC TRADER) personal branding photo</image:caption>
     </image:image>
 
     <image:image>
       <image:loc>https://usamasulaim2001.github.io/usama1.jpg</image:loc>
       <image:title>Usama Sulaiman Abdullahi Personal Photo 2</image:title>
+      <image:caption>Usama Sulaiman Abdullahi (EPHIC TRADER) personal branding photo</image:caption>
     </image:image>
 
     <image:image>
       <image:loc>https://usamasulaim2001.github.io/happy%20Independence.jpg</image:loc>
-      <image:title>Happy Independence Day</image:title>
+      <image:title>Usama Sulaiman Abdullahi Happy Independence Day</image:title>
+      <image:caption>EPHIC TRADER celebrating Nigerian Independence Day</image:caption>
     </image:image>
 
     <image:image>
       <image:loc>https://usamasulaim2001.github.io/EPHIC%20TRADER%20logo.jpg</image:loc>
-      <image:title>EPHIC TRADER Logo</image:title>
+      <image:title>EPHIC TRADER Official Logo</image:title>
+      <image:caption>Official logo of Usama Sulaiman Abdullahi (EPHIC TRADER)</image:caption>
     </image:image>
+
   </url>
 
 </urlset>
