@@ -2,20 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
+  <!-- Home Page -->
   <url>
     <loc>https://usamasulaim2001.github.io/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
 
-    <!-- Babban Hoton Fuska / Profile -->
+    <!-- Babban Hoton Fuska -->
     <image:image>
       <image:loc>https://usamasulaim2001.github.io/EPHIC%20TRADER.jpg</image:loc>
       <image:title>Usama Sulaiman Abdullahi (EPHIC TRADER)</image:title>
       <image:caption>Usama Sulaiman Abdullahi - Financial Markets Trader &amp; Bodybuilder based in Kano, Nigeria</image:caption>
     </image:image>
 
-    <!-- Trading / Chart Analysis Gallery -->
+    <!-- Trading Gallery -->
     <image:image>
       <image:loc>https://usamasulaim2001.github.io/xau%20b4.jpg</image:loc>
       <image:title>EPHIC TRADER XAU Gold Setup Before</image:title>
@@ -40,7 +41,7 @@
       <image:caption>Bitcoin BTC/USD chart analysis 2 by Usama Sulaiman Abdullahi</image:caption>
     </image:image>
 
-    <!-- Gym & Bodybuilding Gallery -->
+    <!-- Gym Gallery -->
     <image:image>
       <image:loc>https://usamasulaim2001.github.io/gym1.jpg</image:loc>
       <image:title>Usama Sulaiman Abdullahi Gym Workout 1</image:title>
@@ -59,7 +60,7 @@
       <image:caption>Bodybuilding and fitness progression by EPHIC TRADER</image:caption>
     </image:image>
 
-    <!-- Personal Gallery & Branding -->
+    <!-- Personal Gallery -->
     <image:image>
       <image:loc>https://usamasulaim2001.github.io/usama.jpg</image:loc>
       <image:title>Usama Sulaiman Abdullahi Personal Photo 1</image:title>
@@ -83,7 +84,22 @@
       <image:title>EPHIC TRADER Official Logo</image:title>
       <image:caption>Official logo of Usama Sulaiman Abdullahi (EPHIC TRADER)</image:caption>
     </image:image>
+  </url>
 
+  <!-- Terms of Service Page -->
+  <url>
+    <loc>https://usamasulaim2001.github.io/terms.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Privacy Policy Page -->
+  <url>
+    <loc>https://usamasulaim2001.github.io/privacy.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
 
 </urlset>
