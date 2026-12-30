@@ -92,375 +92,77 @@
     </script>
 
     <style>
-        html {
-            scroll-behavior: smooth;
-        }
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #0b0f19;
-            color: #e2e8f0;
-            margin: 0;
-            padding: 0;
-            line-height: 1.6;
-        }
-        header {
-            background: linear-gradient(135deg, #111827, #1f2937);
-            padding: 50px 20px;
-            text-align: center;
-            border-bottom: 4px solid #10b981;
-        }
-        .profile-img {
-            width: 160px;
-            height: 160px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 4px solid #10b981;
-            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
-            margin-bottom: 15px;
-        }
-        header h1 {
-            color: #10b981;
-            margin: 0;
-            font-size: 2.8rem;
-            letter-spacing: 1px;
-        }
-        header p {
-            color: #9ca3af;
-            font-size: 1.2rem;
-            margin-top: 10px;
-        }
-        .hero-badges {
-            margin-top: 15px;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 8px;
-        }
-        .hero-badge {
-            background-color: #1f2937;
-            border: 1px solid #374151;
-            color: #34d399;
-            font-size: 0.85rem;
-            padding: 5px 12px;
-            border-radius: 20px;
-            font-weight: 600;
-        }
-        .container {
-            max-width: 850px;
-            margin: 30px auto;
-            padding: 25px;
-            background-color: #111827;
-            border-radius: 12px;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
-        }
-        h2 {
-            color: #10b981;
-            border-bottom: 2px solid #374151;
-            padding-bottom: 8px;
-            margin-top: 0;
-        }
-        .info-table {
-            width: 100%;
-            margin-top: 15px;
-            border-collapse: collapse;
-        }
-        .info-table td {
-            padding: 12px 5px;
-            border-bottom: 1px solid #1f2937;
-        }
-        .info-table td.label {
-            color: #34d399;
-            font-weight: bold;
-            width: 35%;
-        }
-        .gallery {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 15px;
-            margin-top: 15px;
-        }
-        .gallery img {
-            width: 100%;
-            height: 240px;
-            border-radius: 8px;
-            border: 1px solid #374151;
-            object-fit: cover;
-            background-color: #1f2937;
-            transition: transform 0.3s ease;
-            cursor: pointer;
-        }
-        .gallery img:hover {
-            transform: scale(1.05);
-            border-color: #10b981;
-        }
-        .grid-links {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-            gap: 12px;
-            margin-top: 20px;
-        }
-        .grid-links a {
-            display: block;
-            text-align: center;
-            padding: 12px;
-            background-color: #1f2937;
-            color: #ffffff;
-            text-decoration: none;
-            font-weight: 600;
-            border-radius: 8px;
-            border: 1px solid #374151;
-            transition: all 0.3s ease;
-        }
-        .grid-links a:hover {
-            background-color: #10b981;
-            color: #0b0f19;
-            transform: translateY(-2px);
-        }
-        .contact-btn {
-            display: inline-block;
-            margin-top: 15px;
-            padding: 12px 25px;
-            background-color: #10b981;
-            color: #0b0f19;
-            text-decoration: none;
-            font-weight: bold;
-            border-radius: 30px;
-            transition: background 0.3s;
-        }
-        .contact-btn:hover {
-            background-color: #059669;
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            color: #6b7280;
-            font-size: 0.9rem;
-        }
-        .price-ticker {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 15px;
-            margin-top: 15px;
-        }
-        .price-card {
-            background-color: #1f2937;
-            border: 1px solid #374151;
-            border-radius: 10px;
-            padding: 15px;
-            text-align: center;
-        }
-        .price-card h3 {
-            margin: 0 0 5px 0;
-            color: #9ca3af;
-            font-size: 1rem;
-        }
-        .price-card .price {
-            font-size: 1.8rem;
-            font-weight: bold;
-            color: #10b981;
-        }
-        .price-card .change {
-            font-size: 0.9rem;
-            margin-top: 5px;
-        }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #0b0f19; color: #e2e8f0; margin: 0; padding: 0; line-height: 1.6; }
+        header { background: linear-gradient(135deg, #111827, #1f2937); padding: 50px 20px; text-align: center; border-bottom: 4px solid #10b981; }
+        .profile-img { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; border: 4px solid #10b981; box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4); margin-bottom: 15px; }
+        header h1 { color: #10b981; margin: 0; font-size: 2.8rem; letter-spacing: 1px; }
+        header p { color: #9ca3af; font-size: 1.2rem; margin-top: 10px; }
+        .hero-badges { margin-top: 15px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+        .hero-badge { background-color: #1f2937; border: 1px solid #374151; color: #34d399; font-size: 0.85rem; padding: 5px 12px; border-radius: 20px; font-weight: 600; }
+        .container { max-width: 850px; margin: 30px auto; padding: 25px; background-color: #111827; border-radius: 12px; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3); }
+        h2 { color: #10b981; border-bottom: 2px solid #374151; padding-bottom: 8px; margin-top: 0; }
+        .info-table { width: 100%; margin-top: 15px; border-collapse: collapse; }
+        .info-table td { padding: 12px 5px; border-bottom: 1px solid #1f2937; }
+        .info-table td.label { color: #34d399; font-weight: bold; width: 35%; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin-top: 15px; }
+        .gallery img { width: 100%; height: 240px; border-radius: 8px; border: 1px solid #374151; object-fit: cover; background-color: #1f2937; transition: transform 0.3s ease; cursor: pointer; }
+        .gallery img:hover { transform: scale(1.05); border-color: #10b981; }
+        .grid-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-top: 20px; }
+        .grid-links a { display: block; text-align: center; padding: 12px; background-color: #1f2937; color: #ffffff; text-decoration: none; font-weight: 600; border-radius: 8px; border: 1px solid #374151; transition: all 0.3s ease; }
+        .grid-links a:hover { background-color: #10b981; color: #0b0f19; transform: translateY(-2px); }
+        .contact-btn { display: inline-block; margin-top: 15px; padding: 12px 25px; background-color: #10b981; color: #0b0f19; text-decoration: none; font-weight: bold; border-radius: 30px; transition: background 0.3s; }
+        .contact-btn:hover { background-color: #059669; }
+        footer { text-align: center; padding: 20px; color: #6b7280; font-size: 0.9rem; }
+        footer a { color: #10b981; text-decoration: none; margin: 0 8px; }
+        footer a:hover { text-decoration: underline; }
+
+        .price-ticker { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 15px; }
+        .price-card { background-color: #1f2937; border: 1px solid #374151; border-radius: 10px; padding: 15px; text-align: center; }
+        .price-card h3 { margin: 0 0 5px 0; color: #9ca3af; font-size: 1rem; }
+        .price-card .price { font-size: 1.8rem; font-weight: bold; color: #10b981; }
+        .price-card .change { font-size: 0.9rem; margin-top: 5px; }
         .up { color: #34d399; }
         .down { color: #f87171; }
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 15px;
-            margin-top: 15px;
-        }
-        .service-card {
-            background-color: #1f2937;
-            border: 1px solid #374151;
-            border-radius: 10px;
-            padding: 18px;
-            transition: border-color 0.3s;
-        }
-        .service-card:hover {
-            border-color: #10b981;
-        }
-        .service-card h3 {
-            color: #10b981;
-            margin-top: 0;
-            font-size: 1.1rem;
-        }
-        .service-card p {
-            color: #9ca3af;
-            font-size: 0.9rem;
-            margin-bottom: 0;
-        }
-        .track-record {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 15px;
-            margin-top: 15px;
-        }
-        .record-card {
-            background-color: #1f2937;
-            border-left: 4px solid #10b981;
-            padding: 15px;
-            border-radius: 6px;
-        }
-        .record-card .pair {
-            font-weight: bold;
-            color: #e2e8f0;
-        }
-        .record-card .pips {
-            color: #34d399;
-            font-size: 1.2rem;
-            font-weight: bold;
-        }
-        .record-card .date {
-            color: #6b7280;
-            font-size: 0.85rem;
-        }
-        .testimonial-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 15px;
-            margin-top: 15px;
-        }
-        .testimonial-card {
-            background-color: #1f2937;
-            border: 1px solid #374151;
-            border-radius: 10px;
-            padding: 18px;
-            font-style: italic;
-        }
-        .testimonial-card .author {
-            font-style: normal;
-            font-weight: bold;
-            color: #10b981;
-            margin-top: 10px;
-            display: block;
-        }
-        details {
-            background-color: #1f2937;
-            border: 1px solid #374151;
-            border-radius: 8px;
-            padding: 12px 15px;
-            margin-top: 10px;
-            cursor: pointer;
-        }
-        details summary {
-            font-weight: bold;
-            color: #34d399;
-            outline: none;
-        }
-        details p {
-            margin-top: 10px;
-            color: #9ca3af;
-        }
-        .whatsapp-float {
-            position: fixed;
-            width: 60px;
-            height: 60px;
-            bottom: 20px;
-            right: 20px;
-            background-color: #25d366;
-            color: #fff;
-            border-radius: 50%;
-            text-align: center;
-            font-size: 30px;
-            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.4);
-            z-index: 100;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-decoration: none;
-            transition: transform 0.3s ease;
-        }
-        .whatsapp-float:hover {
-            transform: scale(1.1);
-        }
-        .back-to-top {
-            position: fixed;
-            width: 45px;
-            height: 45px;
-            bottom: 90px;
-            right: 27px;
-            background-color: #374151;
-            color: #10b981;
-            border-radius: 50%;
-            display: none;
-            align-items: center;
-            justify-content: center;
-            text-decoration: none;
-            font-size: 20px;
-            z-index: 99;
-            cursor: pointer;
-            transition: background 0.3s;
-        }
-        .back-to-top:hover {
-            background-color: #10b981;
-            color: #0b0f19;
-        }
-        .back-to-top.show {
-            display: flex;
-        }
-        .lightbox {
-            display: none;
-            position: fixed;
-            z-index: 999;
-            left: 0;
-            top: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(0, 0, 0, 0.9);
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-            box-sizing: border-box;
-        }
-        .lightbox.active {
-            display: flex;
-        }
-        .lightbox img {
-            max-width: 100%;
-            max-height: 100%;
-            border-radius: 8px;
-            box-shadow: 0 0 30px rgba(16, 185, 129, 0.4);
-        }
-        .lightbox-close {
-            position: absolute;
-            top: 15px;
-            right: 25px;
-            font-size: 40px;
-            color: #fff;
-            cursor: pointer;
-            font-weight: bold;
-        }
-        .fade-in {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-        }
-        .fade-in.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-        .share-buttons {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            justify-content: center;
-            margin-top: 15px;
-        }
-        .share-btn {
-            display: inline-block;
-            padding: 10px 18px;
-            border-radius: 25px;
-            color: #fff;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.9rem;
-            transition: opacity 0.3s;
-        }
-        .share-btn:hover {
-            opacity: 0.85;
-        }
+
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 15px; }
+        .service-card { background-color: #1f2937; border: 1px solid #374151; border-radius: 10px; padding: 18px; transition: border-color 0.3s; }
+        .service-card:hover { border-color: #10b981; }
+        .service-card h3 { color: #10b981; margin-top: 0; font-size: 1.1rem; }
+        .service-card p { color: #9ca3af; font-size: 0.9rem; margin-bottom: 0; }
+
+        .track-record { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin-top: 15px; }
+        .record-card { background-color: #1f2937; border-left: 4px solid #10b981; padding: 15px; border-radius: 6px; }
+        .record-card .pair { font-weight: bold; color: #e2e8f0; }
+        .record-card .pips { color: #34d399; font-size: 1.2rem; font-weight: bold; }
+        .record-card .date { color: #6b7280; font-size: 0.85rem; }
+
+        .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; margin-top: 15px; }
+        .testimonial-card { background-color: #1f2937; border: 1px solid #374151; border-radius: 10px; padding: 18px; font-style: italic; }
+        .testimonial-card .author { font-style: normal; font-weight: bold; color: #10b981; margin-top: 10px; display: block; }
+
+        details { background-color: #1f2937; border: 1px solid #374151; border-radius: 8px; padding: 12px 15px; margin-top: 10px; cursor: pointer; }
+        details summary { font-weight: bold; color: #34d399; outline: none; }
+        details p { margin-top: 10px; color: #9ca3af; }
+
+        .whatsapp-float { position: fixed; width: 60px; height: 60px; bottom: 20px; right: 20px; background-color: #25d366; color: #fff; border-radius: 50%; text-align: center; font-size: 30px; box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.4); z-index: 100; display: flex; align-items: center; justify-content: center; text-decoration: none; transition: transform 0.3s ease; }
+        .whatsapp-float:hover { transform: scale(1.1); }
+
+        .back-to-top { position: fixed; width: 45px; height: 45px; bottom: 90px; right: 27px; background-color: #374151; color: #10b981; border-radius: 50%; display: none; align-items: center; justify-content: center; text-decoration: none; font-size: 20px; z-index: 99; cursor: pointer; transition: background 0.3s; }
+        .back-to-top:hover { background-color: #10b981; color: #0b0f19; }
+        .back-to-top.show { display: flex; }
+
+        .lightbox { display: none; position: fixed; z-index: 999; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.9); align-items: center; justify-content: center; padding: 20px; box-sizing: border-box; }
+        .lightbox.active { display: flex; }
+        .lightbox img { max-width: 100%; max-height: 100%; border-radius: 8px; box-shadow: 0 0 30px rgba(16, 185, 129, 0.4); }
+        .lightbox-close { position: absolute; top: 15px; right: 25px; font-size: 40px; color: #fff; cursor: pointer; font-weight: bold; }
+
+        .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+        .share-buttons { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 15px; }
+        .share-btn { display: inline-block; padding: 10px 18px; border-radius: 25px; color: #fff; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: opacity 0.3s; }
+        .share-btn:hover { opacity: 0.85; }
         .share-wa { background-color: #25d366; }
         .share-x { background-color: #000000; border: 1px solid #374151; }
         .share-fb { background-color: #1877f2; }
@@ -486,7 +188,6 @@
         </div>
     </header>
 
-    <!-- LIVE MARKET PRICES -->
     <div class="container fade-in">
         <h2>Live Market Prices</h2>
         <p>Real-time Gold (XAU) and Bitcoin (BTC) prices:</p>
@@ -507,86 +208,38 @@
     <div class="container fade-in">
         <h2>About Me</h2>
         <p>Welcome to my official portfolio. I am <strong>Usama Sulaiman Abdullahi</strong>, widely known in the financial space as <strong>EPHIC TRADER</strong>. Based in Kano State, Nigeria, I completed my education from primary to secondary school levels. In 2024, I transitioned into the financial markets, focusing my expertise on trading Gold (XAU), Cryptocurrencies, and Forex pairs.</p>
-        
         <p>Alongside my financial career, I maintain a strong dedication to fitness and bodybuilding. I apply the same consistency, patience, and focus required in high-level physical training to analyzing and mastering the financial charts.</p>
-        
         <table class="info-table">
-            <tr>
-                <td class="label">Full Name:</td>
-                <td>Usama Sulaiman Abdullahi</td>
-            </tr>
-            <tr>
-                <td class="label">Date of Birth:</td>
-                <td>September 12, 2001</td>
-            </tr>
-            <tr>
-                <td class="label">Location:</td>
-                <td>Kano State, Nigeria</td>
-            </tr>
-            <tr>
-                <td class="label">Interests:</td>
-                <td>XAU (Gold) Trading & Bodybuilding</td>
-            </tr>
-            <tr>
-                <td class="label">Languages:</td>
-                <td>English, Hausa (Native)</td>
-            </tr>
+            <tr><td class="label">Full Name:</td><td>Usama Sulaiman Abdullahi</td></tr>
+            <tr><td class="label">Date of Birth:</td><td>September 12, 2001</td></tr>
+            <tr><td class="label">Location:</td><td>Kano State, Nigeria</td></tr>
+            <tr><td class="label">Interests:</td><td>XAU (Gold) Trading & Bodybuilding</td></tr>
+            <tr><td class="label">Languages:</td><td>English, Hausa (Native)</td></tr>
         </table>
     </div>
 
-    <!-- WHAT I OFFER (SERVICES) -->
     <div class="container fade-in">
         <h2>What I Offer</h2>
         <p>Services available for beginners and advanced traders:</p>
         <div class="services-grid">
-            <div class="service-card">
-                <h3>Mentorship / Coaching</h3>
-                <p>One-on-one mentorship to help you understand SMC, price action, and risk management.</p>
-            </div>
-            <div class="service-card">
-                <h3>Trading Signals</h3>
-                <p>Accurate XAU and BTC setups with clear entry, stop loss, and take profit levels.</p>
-            </div>
-            <div class="service-card">
-                <h3>Chart Analysis</h3>
-                <p>Detailed technical analysis and market breakdowns for Gold, Crypto, and Forex pairs.</p>
-            </div>
-            <div class="service-card">
-                <h3>Account Management</h3>
-                <p>Professional management of your trading account with strict risk control.</p>
-            </div>
+            <div class="service-card"><h3>Mentorship / Coaching</h3><p>One-on-one mentorship to help you understand SMC, price action, and risk management.</p></div>
+            <div class="service-card"><h3>Trading Signals</h3><p>Accurate XAU and BTC setups with clear entry, stop loss, and take profit levels.</p></div>
+            <div class="service-card"><h3>Chart Analysis</h3><p>Detailed technical analysis and market breakdowns for Gold, Crypto, and Forex pairs.</p></div>
+            <div class="service-card"><h3>Account Management</h3><p>Professional management of your trading account with strict risk control.</p></div>
         </div>
     </div>
 
-    <!-- TRACK RECORD / TRADING RESULTS -->
     <div class="container fade-in">
         <h2>Trading Track Record</h2>
         <p>Recent successful setups (update with your real results):</p>
         <div class="track-record">
-            <div class="record-card">
-                <div class="pair">XAU/USD — Buy Setup</div>
-                <div class="pips">+180 Pips</div>
-                <div class="date">Dec 2024</div>
-            </div>
-            <div class="record-card">
-                <div class="pair">BTC/USD — Swing Trade</div>
-                <div class="pips">+2,500 Points</div>
-                <div class="date">Nov 2024</div>
-            </div>
-            <div class="record-card">
-                <div class="pair">XAU/USD — Breakout</div>
-                <div class="pips">+120 Pips</div>
-                <div class="date">Oct 2024</div>
-            </div>
-            <div class="record-card">
-                <div class="pair">EUR/USD — Intraday</div>
-                <div class="pips">+65 Pips</div>
-                <div class="date">Sep 2024</div>
-            </div>
+            <div class="record-card"><div class="pair">XAU/USD — Buy Setup</div><div class="pips">+180 Pips</div><div class="date">Dec 2024</div></div>
+            <div class="record-card"><div class="pair">BTC/USD — Swing Trade</div><div class="pips">+2,500 Points</div><div class="date">Nov 2024</div></div>
+            <div class="record-card"><div class="pair">XAU/USD — Breakout</div><div class="pips">+120 Pips</div><div class="date">Oct 2024</div></div>
+            <div class="record-card"><div class="pair">EUR/USD — Intraday</div><div class="pips">+65 Pips</div><div class="date">Sep 2024</div></div>
         </div>
     </div>
 
-    <!-- RUKUNI NA 1: CHART ANALYSIS GALLERY -->
     <div class="container fade-in">
         <h2>Trading Gallery & Chart Analysis</h2>
         <p>Technical chart setups and live analysis for XAU and BTC pairs:</p>
@@ -598,7 +251,6 @@
         </div>
     </div>
 
-    <!-- RUKUNI NA 2: GYM BODYBUILDING GALLERY -->
     <div class="container fade-in">
         <h2>Gym & Bodybuilding Gallery</h2>
         <p>Physical progression tracking and workout updates:</p>
@@ -609,7 +261,6 @@
         </div>
     </div>
 
-    <!-- RUKUNI NA 3: PERSONAL PHOTOS GALLERY -->
     <div class="container fade-in">
         <h2>Personal Gallery & Branding</h2>
         <p>Discipline, branding, and lifestyle updates:</p>
@@ -621,45 +272,22 @@
         </div>
     </div>
 
-    <!-- TESTIMONIALS -->
     <div class="container fade-in">
         <h2>What Clients Say</h2>
         <p>Feedback from people I have worked with:</p>
         <div class="testimonial-grid">
-            <div class="testimonial-card">
-                "EPHIC TRADER helped me understand SMC and risk management. My trading improved a lot!"
-                <span class="author">— Musa A., Kano</span>
-            </div>
-            <div class="testimonial-card">
-                "Clear signals and honest analysis. Highly recommended for anyone serious about XAU trading."
-                <span class="author">— Ibrahim S., Abuja</span>
-            </div>
-            <div class="testimonial-card">
-                "His discipline in both trading and fitness is inspiring. Great mentor!"
-                <span class="author">— Yusuf M., Kaduna</span>
-            </div>
+            <div class="testimonial-card">"EPHIC TRADER helped me understand SMC and risk management. My trading improved a lot!"<span class="author">— Musa A., Kano</span></div>
+            <div class="testimonial-card">"Clear signals and honest analysis. Highly recommended for anyone serious about XAU trading."<span class="author">— Ibrahim S., Abuja</span></div>
+            <div class="testimonial-card">"His discipline in both trading and fitness is inspiring. Great mentor!"<span class="author">— Yusuf M., Kaduna</span></div>
         </div>
     </div>
 
-    <!-- FAQ -->
     <div class="container fade-in">
         <h2>Frequently Asked Questions</h2>
-        <details>
-            <summary>Do you teach beginners?</summary>
-            <p>Yes! I offer mentorship for complete beginners, starting from the basics of chart reading, risk management, and SMC concepts.</p>
-        </details>
-        <details>
-            <summary>How much is mentorship?</summary>
-            <p>Prices depend on the package (monthly, one-on-one, or group). Contact me on WhatsApp for current rates.</p>
-        </details>
-        <details>
-            <summary>What markets do you trade?</summary>
-            <p>I focus mainly on Gold (XAU/USD), Bitcoin (BTC/USD), and major Forex pairs.</p>
-        </details>
-        <details>
-            <summary>How can I contact you?</summary>
-            <p>You can reach me via WhatsApp (+234 916 105 4955) or email (usamasulaiman1212@gmail.com).</p>
-        </details>
+        <details><summary>Do you teach beginners?</summary><p>Yes! I offer mentorship for complete beginners, starting from the basics of chart reading, risk management, and SMC concepts.</p></details>
+        <details><summary>How much is mentorship?</summary><p>Prices depend on the package (monthly, one-on-one, or group). Contact me on WhatsApp for current rates.</p></details>
+        <details><summary>What markets do you trade?</summary><p>I focus mainly on Gold (XAU/USD), Bitcoin (BTC/USD), and major Forex pairs.</p></details>
+        <details><summary>How can I contact you?</summary><p>You can reach me via WhatsApp (+234 916 105 4955) or email (usamasulaiman1212@gmail.com).</p></details>
     </div>
 
     <div class="container fade-in">
@@ -681,7 +309,6 @@
         </div>
     </div>
 
-    <!-- SHARE BUTTONS -->
     <div class="container fade-in">
         <h2>Share My Portfolio</h2>
         <p>Help me reach more people by sharing my official portfolio:</p>
@@ -702,25 +329,22 @@
     </div>
 
     <footer>
-        &copy; 2026 EPHIC TRADER. All Rights Reserved.
+        <p>&copy; 2026 EPHIC TRADER. All Rights Reserved.</p>
+        <p>
+            <a href="terms.html">Terms of Service</a> | 
+            <a href="privacy.html">Privacy Policy</a>
+        </p>
     </footer>
 
-    <!-- Floating WhatsApp Button -->
-    <a href="https://wa.me/2349161054955" class="whatsapp-float" target="_blank" title="Message Usama Sulaiman on WhatsApp">
-        💬
-    </a>
-
-    <!-- Back to Top -->
+    <a href="https://wa.me/2349161054955" class="whatsapp-float" target="_blank" title="Message Usama Sulaiman on WhatsApp">💬</a>
     <a href="#" class="back-to-top" id="backToTop" title="Back to top">↑</a>
 
-    <!-- Lightbox -->
     <div class="lightbox" id="lightbox">
         <span class="lightbox-close" id="lightbox-close">&times;</span>
         <img src="" alt="Enlarged image" id="lightbox-img">
     </div>
 
     <script>
-        // Lightbox functionality
         const galleryImages = document.querySelectorAll('.gallery img');
         const lightbox = document.getElementById('lightbox');
         const lightboxImg = document.getElementById('lightbox-img');
@@ -733,40 +357,20 @@
                 lightbox.classList.add('active');
             });
         });
+        lightboxClose.addEventListener('click', () => lightbox.classList.remove('active'));
+        lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.classList.remove('active'); });
 
-        lightboxClose.addEventListener('click', () => {
-            lightbox.classList.remove('active');
-        });
-
-        lightbox.addEventListener('click', (e) => {
-            if (e.target === lightbox) {
-                lightbox.classList.remove('active');
-            }
-        });
-
-        // Fade-in on scroll
         const fadeElements = document.querySelectorAll('.fade-in');
         const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                }
-            });
+            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
         }, { threshold: 0.1 });
-
         fadeElements.forEach(el => observer.observe(el));
 
-        // Back to Top
         const backToTop = document.getElementById('backToTop');
         window.addEventListener('scroll', () => {
-            if (window.scrollY > 300) {
-                backToTop.classList.add('show');
-            } else {
-                backToTop.classList.remove('show');
-            }
+            if (window.scrollY > 300) backToTop.classList.add('show'); else backToTop.classList.remove('show');
         });
 
-        // Live Prices (CoinGecko API)
         async function fetchPrices() {
             try {
                 const res = await fetch('https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,tether-gold&vs_currencies=usd&include_24hr_change=true');
@@ -779,7 +383,6 @@
                     btcChangeEl.textContent = (btcChange >= 0 ? '▲ +' : '▼ ') + btcChange + '% (24h)';
                     btcChangeEl.className = 'change ' + (btcChange >= 0 ? 'up' : 'down');
                 }
-
                 if (data['tether-gold']) {
                     document.getElementById('xau-price').textContent = '$' + data['tether-gold'].usd.toLocaleString();
                     const xauChange = data['tether-gold'].usd_24h_change.toFixed(2);
@@ -788,15 +391,12 @@
                     xauChangeEl.className = 'change ' + (xauChange >= 0 ? 'up' : 'down');
                 }
             } catch (err) {
-                console.error('Price fetch error:', err);
                 document.getElementById('xau-price').textContent = 'N/A';
                 document.getElementById('btc-price').textContent = 'N/A';
             }
         }
-
         fetchPrices();
-        setInterval(fetchPrices, 60000); // Update every 60 seconds
+        setInterval(fetchPrices, 60000);
     </script>
-
 </body>
 </html>
